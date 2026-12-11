@@ -1,0 +1,20 @@
+{
+  "name": "sqlframe",
+  "package": "sqlframe",
+  "version": "1.0.0",
+  "title": "مكتبة sqlframe للغة APL",
+  "description": "مكتبة sqlframe للغة APL. كلمات عربية للغة APL تلف حزمة sqlframe.",
+  "entry": "sqlframe_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sqlframe"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sqlframe"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sqlframe"
+}
